@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* custom property */
+:root {
+    --accent-color: #800000;  /* could also be coded #800 */
+}
+
+/* default styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+}
+a:hover, a:focus{
+    font-style: italic;
+    color: var(--accent-color);
+}
+h1 {
+    font-size: 150%;
+
+    padding: 0.4em 0;
+    margin: 0.6em 0 0.4em;
+}
+h2 {
+    font-size: 130%;
+    color: var(--accent-color);
+    margin-bottom: 0.25em;
+}
+h3 {
+    font-size: 105%;
+    margin: 0.4em 0 0.2em;
+}
+
+/* the styles for the header */
+header h2{
+    font-size: 175%;
+}
+header h3{
+    font-size: 130%;
+    font-style: italic;
+}
+header img{
+    width: clamp(40px, 10vw, 80px);
+    height: auto;
+    float: left;
+    margin: 0.75em 1em;
+}
+
+
+/* the styles for the main content */
+main {
+    clear: left;
+    padding: 1em;
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+}
+
+main > aside img{
+    width: 12vw;
+    min-width: 40px;
+    max-width: 75px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0.25em 0 0.9em;
+}
+
+main > section h1{
+    margin: 0 0 0.15em 0;
+    padding: 0;
+
+}
+
+
+
+
+footer {
+    text-align: center;
+}
+
+
+/* CSS class */
+.large {
+    font-size: 125%;
+    font-weight: bold;
+}
+
+h1, h2, h3, p, ul{
+    padding-top: 0.25em;
+    padding-bottom: 0.25em;
+}
+
+
+ul{
+    margin-left:2em;
+}
+
+body{
+    width: 80%;
+    max-width: 1024px;
+    margin: auto;
+    border: 2px solid var(--accent-color);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: calc(90% + 0.2vw);
+    line-height: 1.5;
+}
+
+header {
+    line-height: 1.2;
+}
+
+
+
+.featured {
+    margin: 0.75rem 0 1rem;
+    padding: 0.75rem 0;
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+
+.featured img{
+    float: right;
+    margin: -4em 0 0.75em 1em;
+    width: 40%;
+    min-width: 100px;
+    max-width: 250px;
+    height: auto;
+    border: none;
+    border-radius: 0;
+}
+
+
+footer {
+    background-color: var(--accent-color);
+}
+footer p {
+    color: white;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    text-align: center;
+}
+header h2, header h3 {
+    text-indent: 0;
+}
+
+header img{
+    width: 10vw;
+    min-width: 40px;
+    max-width: 80px;
+    height: auto;
+    float: left;
+    margin: 0.75em 1em;
+}
+
+header h2 {
+    padding-bottom: 1em;
+}
+header h3 {
+    padding-bottom: 1em;
+}
+
+blockquote {
+    font-style: italic;
+    padding: 0.5em 1em;
+}
+
+header {
+    line-height: 1.2;
+    border-bottom: 2px solid var(--accent-color);
+    background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100%);
+    padding: 1em;
+}
+
+section img{
+    float: right;
+    margin: 0 0 0.75em 1em;
+    width: 40%;
+    min-width: 100px;
+    max-width: 250px;
+    height: auto;
+}
+
+main img {
+    border: 4px double var(--accent-color);
+    border-radius: 12px;
+    margin: 0.5em 0;
+}
+
+.featured {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+}
+.featured h2,
+.featured h3,
+.featured p {
+    margin-left: 0;
+    padding-left: 0;
+}
+
+/* speaker page tweaks */
+.speaker { padding: 0; }
+
+.speaker h1 {
+    color: var(--accent-color);
+    margin: 0 0 0.5em 0;
+    line-height: 1.2;
+}
+
+.speaker h2 {
+    color: #000;
+    margin: 0.25em 0;
+}
+
+.speaker p {
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
+
+
+.speaker article img {
+    float: right;
+    margin: 0 0 0.75em 1em;
+    width: 40%;
+    min-width: 100px;
+    max-width: 250px;
+    height: auto;
+    border: none;
+    border-radius: 0;
+}
+.speaker article::after {
+    content: "";
+    display: block;
+    clear: both;
+}
